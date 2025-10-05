@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+    <style>
+        .box{
+            width: 100px;
+            height: 100px;
+            border: 2px solid lightcoral;
+            background-color: aquamarine;
+            /* property name | duration | easing function | delay */
+            transition: width 5s linear 2s, background-color 2s
+            ease-in 1s;
+        }
+        .box:hover{
+            width: 400px;
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li>Transform: change the shape.</li>
+        <li>Translate: this is the value of css transform</li>
+        <li>Transition: how long it will the take to do the change of the shape color</li>
+    </ul>
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div> 
+</body>
+</html>
